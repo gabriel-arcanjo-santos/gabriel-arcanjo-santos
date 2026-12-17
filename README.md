@@ -15,7 +15,7 @@
 ```python
 class Gabriel(SistemaCiberFisico):
     curso       = "Engenharia de Sistemas Ciber-Físicos @ PUC-SP"
-    semestre    = 5
+    ano         = 3                          # 3º ano do curso
     sensores    = ["Dados"]                      # observar e medir o mundo
     controlador = ["Inteligência Artificial"]    # aprender e decidir
     atuadores   = ["Engenharia", "Computação"]   # construir o que age
