@@ -1,57 +1,71 @@
-<h1 align="center">Olá, eu sou o Gabriel 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>Estudante de Engenharia de Sistemas Ciber-Físicos na PUC-SP</b><br>
-  Interesse em <b>Dados · Inteligência Artificial · Computação · Cibersegurança · Engenharia</b>
-</p>
+# Olá, eu sou o Gabriel 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=600&lines=Engenharia+de+Sistemas+Ciber-F%C3%ADsicos+%40+PUC-SP;Dados+%C2%B7+IA+%C2%B7+Computa%C3%A7%C3%A3o+%C2%B7+Ciberseguran%C3%A7a;Conectando+o+mundo+f%C3%ADsico+ao+digital+%E2%9A%99%EF%B8%8F" alt="Engenharia de Sistemas Ciber-Físicos · Dados · IA · Computação · Cibersegurança" />
+
+🟢 **Disponível para estágio** · período da tarde · Carapicuíba, SP
+
+</div>
 
 ---
 
-### ⚙️ Minhas áreas, vistas como um sistema ciber-físico
+### 🤖 Se eu fosse um código…
 
-No meu curso, todo sistema segue o mesmo ciclo: **sensores** medem o mundo, um **controlador** decide, **atuadores** agem, e tudo isso precisa estar **protegido**. As áreas que eu estudo se encaixam exatamente nesse ciclo:
+```python
+class Gabriel(SistemaCiberFisico):
+    curso       = "Engenharia de Sistemas Ciber-Físicos @ PUC-SP"
+    semestre    = 5
+    sensores    = ["Dados"]                      # observar e medir o mundo
+    controlador = ["Inteligência Artificial"]    # aprender e decidir
+    atuadores   = ["Engenharia", "Computação"]   # construir o que age
+    firewall    = ["Cibersegurança"]             # proteger tudo isso
+
+    def objetivo(self):
+        return "Transformar dados em decisões e decisões em sistemas reais."
+```
+
+> 💡 **O que é um sistema ciber-físico?** É quando o mundo físico e o software conversam o tempo todo. Um carro autônomo, uma casa inteligente e uma linha de produção automatizada são exemplos. Sensores medem, um computador decide e máquinas agem.
+
+---
+
+### 🗺️ Como minhas áreas se conectam
 
 ```mermaid
 flowchart LR
-    D["📊 Dados<br/>Medir e entender o mundo"]
-    I["🧠 Inteligência Artificial<br/>Aprender e decidir"]
-    E["🛠️ Engenharia e Computação<br/>Construir sistemas que agem"]
-    D --> I --> E
-    E -- "realimentação" --> D
-    S["🔐 Cibersegurança<br/>Proteger todo o ciclo"]
-    S -.-> D
-    S -.-> I
-    S -.-> E
+    D["📊 Dados<br/>observar"] --> I["🧠 IA<br/>decidir"] --> E["🛠️ Engenharia<br/>agir"]
+    E -. "aprende com o resultado" .-> D
+    S["🔐 Cibersegurança<br/>proteger"] -.-> D & I & E
 ```
 
 ---
 
-### 🚀 Projetos
+### 🚀 Missões
 
-| Projeto | Área | Tecnologias |
-|---|---|---|
-| Assistente virtual de atendimento para um escritório de advocacia (projeto real, código privado) | IA · Computação | Python, FastAPI, Gemini, SQLite, Docker |
-| Site institucional com APIs serverless e testes automatizados (projeto real, código privado) | Computação | React, TypeScript, Vite, Vercel |
-| 🔜 Próximos projetos em Dados, Sistemas Embarcados e Cibersegurança | | em construção |
-
----
-
-### 🧰 Tecnologias com que já trabalhei
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+| | Missão | O que faz | Status |
+|---|---|---|---|
+| 🤖 | **Assistente virtual jurídico** | Atende clientes de um escritório de advocacia pelo WhatsApp usando IA | ✅ Em produção (código privado) |
+| 🌐 | **Site institucional** | Site com assistente integrado, APIs e testes automatizados | ✅ No ar (código privado) |
+| 📊 | **Projeto de Dados** | Análise de dados públicos | 🔜 Em breve |
+| 🔐 | **Projeto de Cibersegurança** | Em definição | 🔜 Em breve |
+| 📡 | **Projeto Embarcado** | Sensores conectados a um painel | 🔜 Em breve |
 
 ---
 
-### 🎯 O que estou buscando
+### 🧰 Caixa de ferramentas
 
-Estágio em **Dados, IA, Computação, Cibersegurança ou Engenharia**, no período da **tarde** (estudo de manhã).
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,react,fastapi,sqlite,docker,git,github&theme=light" alt="Python, TypeScript, React, FastAPI, SQLite, Docker, Git, GitHub" />
+</p>
 
-### 📫 Contato
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-gabriel--arcanjo25-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-arcanjo25/)
+<div align="center">
+
+### 📫 Vamos conversar?
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_Arcanjo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-arcanjo25/)
+
+<sub>⚙️ Este perfil também é um sistema em evolução: atualizado a cada novo projeto.</sub>
+
+</div>
