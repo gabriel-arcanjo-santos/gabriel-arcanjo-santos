@@ -45,6 +45,9 @@ flowchart LR
 <sub>Atualizado automaticamente a cada 3 horas pelo GitHub Actions 🤖</sub>
 
 <!--ATIVIDADE:INICIO-->
+| Projeto | Sobre | Linguagem | Última mudança |
+|---|---|---|---|
+| [estudo-de-caso-agente-juridico](https://github.com/gabriel-arcanjo-santos/estudo-de-caso-agente-juridico) | Estudo de caso: agente de IA que automatiza atendimento e agenda de um escritório de advocacia (WhatsApp + site). Arquitetura e decisões, sem código. | — | 18/12/2026 |
 <!--ATIVIDADE:FIM-->
 
 ---
