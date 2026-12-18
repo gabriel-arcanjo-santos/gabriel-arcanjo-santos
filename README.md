@@ -40,11 +40,20 @@ flowchart LR
 
 ---
 
+### 🔄 Em que estou trabalhando
+
+<sub>Atualizado automaticamente a cada 3 horas pelo GitHub Actions 🤖</sub>
+
+<!--ATIVIDADE:INICIO-->
+<!--ATIVIDADE:FIM-->
+
+---
+
 ### 🚀 Missões
 
 | | Missão | O que faz | Status |
 |---|---|---|---|
-| 🤖 | **Assistente virtual jurídico** | Atende clientes de um escritório de advocacia pelo WhatsApp usando IA | ✅ Em produção (código privado) |
+| 🤖 | **Assistente virtual jurídico** | Atende clientes de um escritório de advocacia pelo WhatsApp usando IA | ✅ Em produção · [estudo de caso](https://github.com/gabriel-arcanjo-santos/estudo-de-caso-agente-juridico) |
 | 🌐 | **Site institucional** | Site com assistente integrado, APIs e testes automatizados | ✅ No ar (código privado) |
 | 📊 | **Projeto de Dados** | Análise de dados públicos | 🔜 Em breve |
 | 🔐 | **Projeto de Cibersegurança** | Em definição | 🔜 Em breve |
