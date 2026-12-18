@@ -1,0 +1,44 @@
+# Atualiza a seção "Em que estou trabalhando" do README do perfil.
+# Roda sozinho a cada 3 horas, e também pode ser disparado à mão na aba Actions.
+name: Atualizar atividade do perfil
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # a cada 3 horas (minuto 17 para fugir do horário de pico)
+  workflow_dispatch:          # botão "Run workflow" na aba Actions
+
+permissions:
+  contents: write             # só o necessário: gravar o README deste repositório
+
+concurrency:
+  group: atividade-perfil
+  cancel-in-progress: true
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar a lista de projetos recentes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USUARIO: ${{ github.repository_owner }}
+        run: python .github/scripts/atividade.py
+
+      - name: Salvar, se algo mudou
+        run: |
+          if git diff --quiet README.md; then
+            echo "Nada mudou. Nenhum commit."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: atualiza atividade recente do perfil"
+          git push
